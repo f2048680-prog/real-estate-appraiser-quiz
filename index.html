@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f2737">
+  <title>不動產估價師｜考古題練習室</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top"><span class="brand-mark">估</span><span>不動產估價師<span class="brand-small">考古題練習室</span></span></a>
+      <nav aria-label="主選單"><a href="#practice">開始練習</a><a href="#papers">官方試卷</a><a href="#about">資料說明</a></nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">考選部試題整理 · 113—115 年</span>
+          <h1>把歷屆試題，<br><em>練成自己的實力。</em></h1>
+          <p class="hero-copy">三個年度、七門考試科目官方試卷完整收錄。用主題選擇題即答即評，再用原題申論與參考要點練習完整作答。</p>
+          <a class="primary-link" href="#practice">開始測驗 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="hero-card" aria-label="網站收錄數量">
+          <div class="card-label">練習總覽</div>
+          <div class="stats"><div><strong>3</strong><span>個年度</span></div><div><strong>21</strong><span>份試卷</span></div><div><strong>12</strong><span>道精選申論</span></div></div>
+          <div class="hero-rule"></div>
+          <p>原版試卷可離線開啟。練習題與參考作答皆標示來源，方便回頭核對。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="practice" class="practice-section wrap">
+      <div class="section-heading"><div><span class="section-kicker">01 / PRACTICE</span><h2>選一種方式，開始練習</h2><p>先用短題確認觀念，再挑一題申論寫出完整論述。</p></div></div>
+      <div class="filters" aria-label="練習設定">
+        <div><span class="filter-label">年度</span><div id="yearFilters" class="chips" role="group" aria-label="選擇年度"></div></div>
+        <div><label class="filter-label" for="subjectFilter">科目</label><select id="subjectFilter"><option value="all">全部科目</option><option value="不動產估價理論">不動產估價理論</option><option value="不動產經濟學">不動產經濟學</option></select></div>
+      </div>
+      <div class="mode-tabs" role="tablist" aria-label="測驗模式">
+        <button id="quizTab" type="button" role="tab" aria-selected="true">快問快答 <small>自動判分</small></button>
+        <button id="essayTab" type="button" role="tab" aria-selected="false">申論練習 <small>對照要點自評</small></button>
+      </div>
+      <div id="practicePanel" class="practice-panel" aria-live="polite"></div>
+    </section>
+
+    <section id="papers" class="paper-section">
+      <div class="wrap">
+        <div class="section-heading"><div><span class="section-kicker">02 / ARCHIVE</span><h2>官方試卷資料庫</h2><p>113、114、115 年各七門科目，共 21 份考選部 PDF。</p></div><div class="source-badge">來源：考選部</div></div>
+        <div id="paperLibrary"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section wrap">
+      <span class="section-kicker">03 / ABOUT</span><h2>資料與評分說明</h2>
+      <div class="about-grid">
+        <article><div class="about-number">01</div><h3>官方試題</h3><p>PDF 直接下載自考選部考畢試題查詢平臺，網站內提供本機檔案與官方連結。引用時請以原始試卷為準。</p></article>
+        <article><div class="about-number">02</div><h3>參考答案</h3><p>不動產估價師這些專業科目為申論題，官方頁面未提供標準答案。本站的作答要點由本站編寫，供練習使用，並非官方評分標準。</p></article>
+        <article><div class="about-number">03</div><h3>即時評分</h3><p>快問快答是依原題主題改編的選擇題，點選後立即顯示正誤。申論題須自行對照四項要點勾選，每項 6.25 分，僅供自我檢查。</p></article>
+      </div>
+      <p class="legal-note">考選部網站聲明：本網站資料歡迎連結使用；引用時請註明資料來源並確保資料完整，均不得任意增刪。本站收錄的官方 PDF 保持原檔；網頁中的原題為練習摘錄。</p>
+      <div class="official-links"><a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=113130&amp;y=2024" target="_blank" rel="noopener">113 年官方查詢 ↗</a><a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=114130&amp;y=2025" target="_blank" rel="noopener">114 年官方查詢 ↗</a><a href="https://wwwq.moex.gov.tw/exam/wFrmExamQandASearch.aspx?e=115130&amp;y=2026" target="_blank" rel="noopener">115 年官方查詢 ↗</a><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060077" target="_blank" rel="noopener">不動產估價技術規則 ↗</a></div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>不動產估價師考古題練習室</span><span>113—115 年 · 離線可用</span></div></footer>
+</body>
+</html>
